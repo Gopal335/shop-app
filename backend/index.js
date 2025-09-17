@@ -1,11 +1,11 @@
 const express=require("express");
 const app=express();
 const connectDB=require("./config/db");
-const cors=require("cors");
+// const cors=require("cors");
 const path=require("path");
 
 const route=require("./routes/product");
-app.use(cors()); 
+// app.use(cors()); 
 
 // app.use(express.static('dist'))
 
